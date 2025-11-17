@@ -1,0 +1,10 @@
+body { font-family: system-ui, Arial, sans-serif; background:#f6f8fa; color:#222; margin:0; padding:20px; }
+.container { max-width:900px; margin:0 auto; background:white; padding:20px; border-radius:8px; box-shadow: 0 3px 10px rgba(0,0,0,0.06); }
+.create { display:flex; gap:8px; margin-bottom:12px; }
+.create input { flex:1; padding:8px; font-size:16px; }
+.create button { padding:8px 12px; }
+.sessions { display:flex; flex-direction:column; gap:8px; }
+.session { display:flex; justify-content:space-between; align-items:center; padding:8px; border:1px solid #eee; border-radius:6px; }
+.qrWrap { margin-top:16px; text-align:center; }
+.hidden { display:none; }
+.qrWrap img { max-width:300px; border:1px solid #ddd; padding:8px; background:white; }
